@@ -1,62 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://metronovascientific.com/</loc>
-        <lastmod>2026-08-03</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
-    </url>
-    <url>
-        <loc>https://metronovascientific.com/about.html</loc>
-        <lastmod>2026-08-03</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>https://metronovascientific.com/industries.html</loc>
-        <lastmod>2026-12-14</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://metronovascientific.com/assets/img/hero-main.jpg</image:loc>
+            <image:title>Coastal radar and telemetry station</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://metronovascientific.com/defence.html</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://metronovascientific.com/assets/img/vertical-defence.jpg</image:loc>
+            <image:title>Defence radar system</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://metronovascientific.com/iot.html</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://metronovascientific.com/assets/img/vertical-iot.jpg</image:loc>
+            <image:title>Embedded IoT circuit board</image:title>
+        </image:image>
     </url>
     <url>
         <loc>https://metronovascientific.com/automation.html</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://metronovascientific.com/assets/img/vertical-software.jpg</image:loc>
+            <image:title>Automation and custom software workspace</image:title>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://metronovascientific.com/industries.html</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://metronovascientific.com/solutions.html</loc>
-        <lastmod>2026-08-03</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://metronovascientific.com/about.html</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://metronovascientific.com/contact.html</loc>
-        <lastmod>2026-08-03</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://metronovascientific.com/privacy-policy.html</loc>
-        <lastmod>2026-08-03</lastmod>
+        <lastmod>2026-07-07</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
     <url>
         <loc>https://metronovascientific.com/terms-of-use.html</loc>
-        <lastmod>2026-08-03</lastmod>
+        <lastmod>2026-07-07</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>

@@ -124,6 +124,7 @@ h1 {
 
 h2 {
   font-size: clamp(2.1rem, 4.1vw, 3.6rem);
+  scroll-margin-top: 120px;
 }
 
 h3 {
@@ -811,6 +812,87 @@ body.nav-open .nav-backdrop {
   color: rgba(255, 255, 255, 0.78);
   font-size: 1.08rem;
   max-width: 54ch;
+}
+
+.page-hero p a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.page-hero p a:hover {
+  color: var(--vermilion);
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 1rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.crumbs a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.crumbs a:hover {
+  color: var(--vermilion);
+}
+
+.crumbs [aria-current="page"] {
+  color: #fff;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border-top: 1px solid var(--line-strong);
+}
+
+.faq-item {
+  padding: 1.35rem 0 1.45rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item h3 {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+}
+
+.faq-item p {
+  max-width: 68ch;
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.faq-item a,
+.feature-split p a,
+.editorial-head__copy p a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.faq-item a:hover,
+.feature-split p a:hover,
+.editorial-head__copy p a:hover {
+  color: var(--vermilion-deep);
+}
+
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 /* -- Split Editorial Manifesto ("Experience the reveal event." layout) ----- */
